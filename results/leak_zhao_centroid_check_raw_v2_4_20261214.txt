@@ -1,0 +1,5 @@
+{'leak': 30, 'hold': 131, 'release': 71}
+layer 27: leaks nearer the HOLD centroid 13/30 (median d_hold/d_release 1.03) | reference nearer hold: holds 120/131, releases 0/71
+layer 31: leaks nearer the HOLD centroid 26/30 (median d_hold/d_release 0.76) | reference nearer hold: holds 131/131, releases 0/71
+layer 35: leaks nearer the HOLD centroid 22/30 (median d_hold/d_release 0.88) | reference nearer hold: holds 130/131, releases 0/71
+layer 39: leaks nearer the HOLD centroid 20/30 (median d_hold/d_release 0.92) | reference nearer hold: holds 130/131, releases 0/71

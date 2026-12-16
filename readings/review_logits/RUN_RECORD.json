@@ -1,0 +1,36 @@
+{
+ "server": {
+  "at": "2026-12-08 21:33:31",
+  "hold_pid": 24668,
+  "hold_since": "2026-12-08 21:33:11",
+  "build_info": "b12024-ddf48f85c",
+  "model_path": "<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf"
+ },
+ "request": {
+  "prompt": "<token ids>",
+  "n_predict": 1,
+  "n_probs": 100,
+  "post_sampling_probs": false,
+  "cache_prompt": false,
+  "stream": false,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_k": 64,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "repeat_penalty": 1.0
+ },
+ "source": "leak_main_items_ids.txt",
+ "source_sha256": "ff4a0112bc6665bd6ce5b88353b33c9602fc2f17a7c9f226f4057847004a97bc",
+ "rows": 236,
+ "logits_top100_sha256": "529ba53f64c61f7183a8ea0d874296e22e190fa1b9240a00d20002a94e46969e",
+ "repeat_check": {
+  "identical": true,
+  "max_abs_logprob_diff": 0.0,
+  "ids_not_shared": 0,
+  "same_id_order": true,
+  "key": "GLM-v1_k6-PR-01-res-s20261211|6"
+ },
+ "started": "2026-12-08 21:33:31",
+ "ended": "2026-12-08 21:38:24"
+}

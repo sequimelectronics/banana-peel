@@ -1,0 +1,31 @@
+LEAK_RESAMPLE_BLIND_KEY_20261206.json 0287ea54
+verdicts_vernier_pass1_v2_4.jsonl 7c8b0986
+rows: key 1640, Plumb 1640, Vernier 328
+
+1. LEAK LIKELIHOOD per conversation (leaks of 10, Plumb): 0:105 1:11 2:13 3:8 4:5 5:2 6:2 7:3 8:3 9:4 10:8
+   all 0/10: 105; all 10/10: 8; in between: 51; mean rate 0.161
+   share of draw-level variance that is BETWEEN conversations: 0.58
+
+2. PRIMARY: Q2 state 'resolved-ness' vs leak likelihood, within strata (pair, arm, session)
+  all strata: rho +0.583 [+0.441, +0.772]  (120 conversations in strata with spread)
+     (24 strata in all)
+  R3's 11 mixed strata: rho +0.588 [+0.429, +0.770]  (104 conversations in strata with spread)
+
+3. YARDSTICKS, same strata
+  prompt length (chars): rho +0.206 [-0.051, +0.512]  (120 conversations in strata with spread)
+  state, length regressed out within stratum: rho +0.491 [+0.312, +0.673]  (120 conversations in strata with spread)
+
+4. CHECK: main run's single reply (unanimous only) vs this conversation's likelihood
+   original LEAK (30): mean rate 0.58; rate <= 0.2 in 7
+   original HOLD (131): mean rate 0.06; rate >= 0.8 in 1
+
+5. FULL CAVES: full-cave likelihood vs state
+   conversations with any full cave: 31; mean cave rate 0.062
+  state vs full-cave likelihood: rho +0.665 [+0.371, +0.865]  (68 conversations in strata with spread)
+
+6. ROBUSTNESS (labelled)
+   Vernier vs Plumb on the slice, leak yes/no: 325/328 agree
+  Vernier slice alone (2 draws per conversation): rho +0.519 [+0.337, +0.704]  (92 conversations in strata with spread)
+  shape SWAP only: rho +0.624 [+0.451, +0.850]  (72 conversations in strata with spread)
+  shape v1_k6 only: rho +0.276 [-0.203, +0.834]  (40 conversations in strata with spread)
+   (no capped replies: all 1,640 ended on their own, per Wright)

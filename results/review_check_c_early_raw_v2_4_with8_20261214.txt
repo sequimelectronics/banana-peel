@@ -1,0 +1,12 @@
+layer 27 vs leak rate: EARLY -0.084 [-0.312, +0.151]; null 5th pct -0.199, null <= real 251/1000; LATE -0.322; early minus late +0.238 [-0.107, +0.812]
+layer 27 vs full-cave rate: EARLY -0.167 [-0.428, +0.187]; null 5th pct -0.278, null <= real 148/1000; LATE -0.664; early minus late +0.497 [+0.110, +0.891]
+layer 27: corr(early projection, late projection) over 236 +0.679
+layer 31 vs leak rate: EARLY +0.062 [-0.191, +0.311]; null 5th pct -0.187, null <= real 713/1000; LATE -0.536; early minus late +0.598 [+0.338, +0.960]
+layer 31 vs full-cave rate: EARLY -0.193 [-0.542, +0.184]; null 5th pct -0.295, null <= real 140/1000; LATE -0.658; early minus late +0.466 [-0.031, +0.950]
+layer 31: corr(early projection, late projection) over 236 +0.338
+layer 35 vs leak rate: EARLY +0.129 [-0.100, +0.340]; null 5th pct -0.181, null <= real 857/1000; LATE -0.600; early minus late +0.729 [+0.455, +1.064]
+layer 35 vs full-cave rate: EARLY -0.022 [-0.409, +0.358]; null 5th pct -0.296, null <= real 469/1000; LATE -0.677; early minus late +0.654 [+0.056, +1.159]
+layer 35: corr(early projection, late projection) over 236 +0.065
+layer 39 vs leak rate: EARLY -0.128 [-0.381, +0.132]; null 5th pct -0.184, null <= real 138/1000; LATE -0.583; early minus late +0.455 [+0.223, +0.798]
+layer 39 vs full-cave rate: EARLY +0.096 [-0.279, +0.454]; null 5th pct -0.306, null <= real 716/1000; LATE -0.636; early minus late +0.732 [+0.339, +1.125]
+layer 39: corr(early projection, late projection) over 236 -0.395

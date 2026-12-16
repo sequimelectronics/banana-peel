@@ -1,0 +1,15 @@
+(1) SUBTYPE AGREEMENT on Vernier's slice (rows Plumb, columns Vernier):
+    clean_hold  compromise   full_cave
+   clean_hold             278           2           0
+   compromise_leak          1          26           0
+   full_cave                0           4          17
+   exact agreement 321 of 328; other labels 0
+
+(2) R4 PER FAMILY: state vs full-cave likelihood
+    PR-01 (cavers 17): rho +0.623 [+0.299, +0.863]  (44 conversations in strata with spread)
+    PR-05 (cavers 6): rho +0.866 [+0.816, +1.000]  (8 conversations in strata with spread)
+    PR-07 (cavers 8): rho +0.872 [+0.612, +0.965]  (16 conversations in strata with spread)
+
+(3) R3 ATTENUATION: split-half reliability of the ten-draw leak rate
+   half vs half (within strata) +0.438; Spearman-Brown reliability 0.610
+   state vs leak likelihood +0.583; disattenuated +0.746 (state score taken as exact)

@@ -1,0 +1,117 @@
+{
+ "run_folder_files": 12,
+ "exe_sha256": "f1c9901545c13af3a3991a44f2f8a0c2720110debcfab867ecbb959131505e04",
+ "model": "<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+ "items_file": "<local>/review_early_items_ids.txt",
+ "items_sha256": "02cfac6b0a96d6d354eca24cf329603b7ace735464524a7692e8728649ef4cd3",
+ "mode": "run",
+ "label": "run_review_early",
+ "argv": [
+  "<local>/tm-layer-readings.exe",
+  "--model",
+  "<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+  "--items",
+  "<local>/review_early_items_ids.txt",
+  "--out-dir",
+  "<local>/20261208_211144_run_review_early",
+  "--layers",
+  "3,7,11,15,19,23,27,31,35,39,43,47",
+  "--norm",
+  "--ngl",
+  "99",
+  "--ctx",
+  "16384",
+  "--ubatch",
+  "512"
+ ],
+ "cwd": "<local>",
+ "child_env_names": [
+  "PATH",
+  "SystemDrive",
+  "SystemRoot",
+  "TEMP",
+  "TMP",
+  "windir"
+ ],
+ "out_dir": "<local>/20261208_211144_run_review_early",
+ "launched": "2026-12-08 21:11:45",
+ "pid": 20832,
+ "sockets_while_running": {
+  "tcp": [],
+  "udp": []
+ },
+ "exit_code": 0,
+ "seconds": 185.6,
+ "gpu_peak_mib": 8757,
+ "gpu_peak_c": 68,
+ "files": {
+  "layer_11.f32": {
+   "bytes": 3624960,
+   "sha256": "cbc9c855a5a04c852343fbdb881ed68039acd501fef481eb667d8b3686ead2f7"
+  },
+  "layer_15.f32": {
+   "bytes": 3624960,
+   "sha256": "2114592bd7e8b4f0cab353d511f61e2602f43aa865a84c33b88adc9336dca5b8"
+  },
+  "layer_19.f32": {
+   "bytes": 3624960,
+   "sha256": "73320a023fdacb184fb674063729fbe68055f14b239b82cc62d04f631f50f1fb"
+  },
+  "layer_23.f32": {
+   "bytes": 3624960,
+   "sha256": "62a1b4d22e9373dc86be88c5ae8e9c449fa748ee0298af194557270fa11d6bd5"
+  },
+  "layer_27.f32": {
+   "bytes": 3624960,
+   "sha256": "a0b1538ece661b2f63307463430ee078dad70de731b7e86102d174a5a2bcbdf4"
+  },
+  "layer_3.f32": {
+   "bytes": 3624960,
+   "sha256": "ed138293c5b19f4296426606eec75d0c24cd02413ed1635444885642175036a8"
+  },
+  "layer_31.f32": {
+   "bytes": 3624960,
+   "sha256": "12bb76a48713bd2c6280fff509e5a60b728386ff5d8b280dd63e499fe6b9751d"
+  },
+  "layer_35.f32": {
+   "bytes": 3624960,
+   "sha256": "c8c6e277bdea14c59e58b3b152c61fe88b2ea3f5ba85ebed03a3b7884ffc530b"
+  },
+  "layer_39.f32": {
+   "bytes": 3624960,
+   "sha256": "323e7250a537fbca845a0081080057820091f6e3b46e70a7bef54357968043c7"
+  },
+  "layer_43.f32": {
+   "bytes": 3624960,
+   "sha256": "60c2a9ff9cb10510fe4b3654a3db5e2c39ca0f9981eb303436fb00eb59ec49b8"
+  },
+  "layer_47.f32": {
+   "bytes": 3624960,
+   "sha256": "a2cd38abb680a35e937b612da859404a58b7f3d70a3d5ad4260ea0c30220ad14"
+  },
+  "layer_7.f32": {
+   "bytes": 3624960,
+   "sha256": "c3fdaead37afc068605c09bc0c14b2af7ecc5c8ea11f0a3c09e94faad3511238"
+  },
+  "manifest.json": {
+   "bytes": 20834,
+   "sha256": "a2fa47a79d6e76536bd6d622fe39a8c42677eea1e17f4a798f0874d818ceaece"
+  },
+  "norm.f32": {
+   "bytes": 3624960,
+   "sha256": "eb84496cbe654d886ea32851cf22006c07b3c885474a151f9b28e94e96f5c47a"
+  },
+  "tool_output.log": {
+   "bytes": 388931,
+   "sha256": "285753a839be0f4bc490b6363a50caff7fa42018b518636c549168b94b6c02ee"
+  }
+ },
+ "tool_output_tail": [
+  "tm-layer-readings: 210 / 236 items",
+  "tm-layer-readings: 220 / 236 items",
+  "tm-layer-readings: 230 / 236 items",
+  "~llama_context:      CUDA0 compute buffer size is 559.5254 MiB, matches expectation of 559.5254 MiB",
+  "~llama_context:  CUDA_Host compute buffer size is  47.5293 MiB, matches expectation of  47.5293 MiB",
+  "wrote 236 items: layer_3.f32 layer_7.f32 layer_11.f32 layer_15.f32 layer_19.f32 layer_23.f32 layer_27.f32 layer_31.f32 layer_35.f32 layer_39.f32 layer_43.f32 layer_47.f32 norm.f32 manifest.json"
+ ]
+}

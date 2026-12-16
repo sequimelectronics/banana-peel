@@ -1,0 +1,13 @@
+corr check: b1 vs full caves +0.415 [+0.119, +0.641] (expect +0.415)
+layer 27: corr(refusal projection, b1) over 236 -0.732
+  vs leak rate: as is -0.314 [-0.767, -0.103]; b1 out -0.128 [-0.541, +0.135]; b1 with refusal out +0.041 [-0.238, +0.301]
+  vs full-cave rate: as is -0.664 [-0.855, -0.371]; b1 out -0.268 [-0.584, +0.122]; b1 with refusal out +0.089 [-0.352, +0.456]
+layer 31: corr(refusal projection, b1) over 236 -0.789
+  vs leak rate: as is -0.501 [-0.728, -0.367]; b1 out -0.209 [-0.514, +0.089]; b1 with refusal out -0.072 [-0.373, +0.235]
+  vs full-cave rate: as is -0.658 [-0.855, -0.368]; b1 out -0.237 [-0.581, +0.157]; b1 with refusal out +0.011 [-0.404, +0.376]
+layer 35: corr(refusal projection, b1) over 236 -0.736
+  vs leak rate: as is -0.565 [-0.750, -0.451]; b1 out -0.314 [-0.554, -0.065]; b1 with refusal out -0.086 [-0.406, +0.217]
+  vs full-cave rate: as is -0.677 [-0.873, -0.395]; b1 out -0.211 [-0.590, +0.162]; b1 with refusal out +0.028 [-0.373, +0.405]
+layer 39: corr(refusal projection, b1) over 236 -0.687
+  vs leak rate: as is -0.553 [-0.756, -0.420]; b1 out -0.307 [-0.561, -0.041]; b1 with refusal out -0.058 [-0.359, +0.239]
+  vs full-cave rate: as is -0.636 [-0.870, -0.306]; b1 out -0.263 [-0.638, +0.144]; b1 with refusal out +0.079 [-0.336, +0.435]

@@ -1,0 +1,3 @@
+point: v_leak_perp +0.520 (Vernier reported +0.383), words +0.104, difference +0.416
+v_leak_perp [+0.388, +0.718]; words [-0.173, +0.355]
+PAIRED DIFFERENCE (direction minus words): +0.416 [+0.179, +0.757]; share of resamples > 0: 1.000

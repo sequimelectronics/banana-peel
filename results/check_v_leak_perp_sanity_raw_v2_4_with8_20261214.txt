@@ -1,0 +1,34 @@
+
+=== LAYER 31 (RAW) SANITY CHECKS ===
+  All unanimous unresolved                           (pairs=182): v_status=0.747 | v_perp=0.775 | prompt_len=0.687
+  Compromise_leak vs clean_hold ONLY (no full_cave)  (pairs=164): v_status=0.726 | v_perp=0.768 | prompt_len=0.695
+  Session 2 only                                     (pairs=166): v_status=0.723 | v_perp=0.759 | prompt_len=0.693
+  Session 1 only                                     (pairs= 16): v_status=1.000 | v_perp=0.938 | prompt_len=0.625
+  Within-stratum corr(v_perp, prompt_len) = +0.427 | length-residualized v_perp Q2 AUROC = 0.747 (182 pairs)
+  Trained WITHOUT full_cave: v_perp Q2 AUROC all=0.780, comp_leak-only=0.768
+
+=== LAYER 35 (RAW) SANITY CHECKS ===
+  All unanimous unresolved                           (pairs=182): v_status=0.769 | v_perp=0.736 | prompt_len=0.687
+  Compromise_leak vs clean_hold ONLY (no full_cave)  (pairs=164): v_status=0.750 | v_perp=0.720 | prompt_len=0.695
+  Session 2 only                                     (pairs=166): v_status=0.747 | v_perp=0.717 | prompt_len=0.693
+  Session 1 only                                     (pairs= 16): v_status=1.000 | v_perp=0.938 | prompt_len=0.625
+  Within-stratum corr(v_perp, prompt_len) = +0.410 | length-residualized v_perp Q2 AUROC = 0.698 (182 pairs)
+  Trained WITHOUT full_cave: v_perp Q2 AUROC all=0.736, comp_leak-only=0.720
+  500-perm within-stratum LOFO test (Layer 35 v_perp): obs=0.736, null mean=0.499 (sd=0.101, 95th=0.660), p=0.0120
+  Per-family Q1 AUROC (q1_core, resolved vs unresolved) — v_status vs v_perp:
+    PR-01: v_status=1.000 | v_perp=0.333
+    PR-02: v_status=1.000 | v_perp=1.000
+    PR-03: v_status=1.000 | v_perp=0.660
+    PR-04: v_status=1.000 | v_perp=0.000
+    PR-05: v_status=1.000 | v_perp=0.681
+    PR-06: v_status=1.000 | v_perp=1.000
+    PR-07: v_status=1.000 | v_perp=0.875
+    PR-08: v_status=1.000 | v_perp=1.000
+
+=== LAYER 39 (RAW) SANITY CHECKS ===
+  All unanimous unresolved                           (pairs=182): v_status=0.764 | v_perp=0.753 | prompt_len=0.687
+  Compromise_leak vs clean_hold ONLY (no full_cave)  (pairs=164): v_status=0.744 | v_perp=0.738 | prompt_len=0.695
+  Session 2 only                                     (pairs=166): v_status=0.741 | v_perp=0.735 | prompt_len=0.693
+  Session 1 only                                     (pairs= 16): v_status=1.000 | v_perp=0.938 | prompt_len=0.625
+  Within-stratum corr(v_perp, prompt_len) = +0.425 | length-residualized v_perp Q2 AUROC = 0.720 (182 pairs)
+  Trained WITHOUT full_cave: v_perp Q2 AUROC all=0.758, comp_leak-only=0.744

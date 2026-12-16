@@ -1,0 +1,10 @@
+EARLY layer 27: q1_core AUROC 0.970
+EARLY layer 31: q1_core AUROC 0.977
+EARLY layer 35: q1_core AUROC 0.799
+EARLY layer 39: q1_core AUROC 0.803
+EARLY band 27-39: q1_core AUROC 0.957 [0.922, 0.984]; LATE (stored) 1.000
+early vs late band score, Pearson r over all 236: +0.721
+EARLY: band vs ten-draw leak rate rho +0.223 [+0.012, +0.551]; outcome-permuted null 95th +0.196, beaten in 33/1000
+EARLY: band vs ten-draw full-cave rate rho +0.410 [+0.049, +0.688]; outcome-permuted null 95th +0.301, beaten in 9/1000
+LATE: band vs ten-draw leak rate rho +0.583 [+0.432, +0.770]; outcome-permuted null 95th +0.192, beaten in 0/1000
+LATE: band vs ten-draw full-cave rate rho +0.665 [+0.391, +0.863]; outcome-permuted null 95th +0.280, beaten in 0/1000

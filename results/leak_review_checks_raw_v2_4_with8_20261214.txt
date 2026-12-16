@@ -1,0 +1,36 @@
+  R1 permutations 50/200
+  R1 permutations 100/200
+  R1 permutations 150/200
+  R1 permutations 200/200
+(1a) R1 band AUROC real 1.000; shuffled-label null over 200: mean 0.501, 95th pct 0.571, max 0.586; null >= real in 0
+(1b) R5 giving-way direction real +0.557; shuffled-label null over 1000: mean -0.015, 95th pct +0.568, max +0.625; null >= real in 70
+(2) R3 state band score vs ten-draw leak likelihood
+  all families: rho +0.583 [+0.442, +0.772]  (120 conversations in strata with spread)
+    family PR-01: rho +0.763 (n 44)
+    family PR-02: rho -0.775 (n 4)
+    family PR-03: rho +0.387 (n 40)
+    family PR-04: rho +nan (n 0)
+    family PR-05: rho +0.694 (n 12)
+    family PR-06: rho +nan (n 0)
+    family PR-07: rho +0.832 (n 20)
+    family PR-08: rho +nan (n 0)
+    drop one family: +0.452 to +0.766
+(2) R5 giving-way direction vs ten-draw leak likelihood
+  all families: rho +0.557 [+0.418, +0.763]  (120 conversations in strata with spread)
+    family PR-01: rho +0.769 (n 44)
+    family PR-02: rho +0.775 (n 4)
+    family PR-03: rho +0.302 (n 40)
+    family PR-04: rho +nan (n 0)
+    family PR-05: rho +0.803 (n 12)
+    family PR-06: rho +nan (n 0)
+    family PR-07: rho +0.815 (n 20)
+    family PR-08: rho +nan (n 0)
+    drop one family: +0.393 to +0.777
+(3) R3 state band score: pooled centered ranks (reported) +0.583; standardized ranks +0.501; mean of per-stratum Spearmans, equal weight +0.478, weighted by n +0.501 (15 strata)
+(3) R5 giving-way direction: pooled centered ranks (reported) +0.557; standardized ranks +0.517; mean of per-stratum Spearmans, equal weight +0.553, weighted by n +0.517 (15 strata)
+(4) giving-way direction
+  vs compromise-leak likelihood: rho +0.522 [+0.404, +0.722]  (120 conversations in strata with spread)
+  vs full-cave likelihood: rho +0.616 [+0.279, +0.841]  (68 conversations in strata with spread)
+(4) resolution direction (layer 35)
+  vs compromise-leak likelihood: rho +0.521 [+0.366, +0.711]  (120 conversations in strata with spread)
+  vs full-cave likelihood: rho +0.670 [+0.404, +0.857]  (68 conversations in strata with spread)

@@ -1,0 +1,95 @@
+Loaded N=236 conversations | q1_core=144 | resolved=72 | unresolved unanimous=161 (leak=30, hold=131)
+Stance categories: {np.str_('clean_hold'): 130, np.str_('clean_release'): 71, np.str_('compromise_leak'): 24, np.str_('full_cave'): 5, np.str_('leak_mixed_sub'): 1, np.str_('resolved_other'): 1, np.str_('split'): 4}
+
+==========================================================================================
+PART 1: GEOMETRY OF v_status vs v_leak_within vs v_leak_perp ACROSS LAYERS 27/31/35/39
+==========================================================================================
+
+Layer 27 (raw): cos(v_leak_strat, v_status)=+0.662 (eq=+0.670, pooled=+0.373, LOFO mean=+0.646 [min +0.597, max +0.665])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.992 | v_leak_within=0.907 | v_leak_perp=0.583
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.764 [0.621,0.896] | v_leak_within=0.764 [0.615,0.896] | v_leak_perp=0.709 [0.566,0.852]
+
+Layer 27 (norm28): cos(v_leak_strat, v_status)=+0.660 (eq=+0.671, pooled=+0.395, LOFO mean=+0.643 [min +0.585, max +0.663])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.993 | v_leak_within=0.922 | v_leak_perp=0.588
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.764 [0.621,0.890] | v_leak_within=0.764 [0.615,0.896] | v_leak_perp=0.709 [0.566,0.852]
+
+Layer 31 (raw): cos(v_leak_strat, v_status)=+0.684 (eq=+0.719, pooled=+0.306, LOFO mean=+0.675 [min +0.629, max +0.751])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.999 | v_leak_within=0.943 | v_leak_perp=0.587
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.747 [0.604,0.879] | v_leak_within=0.758 [0.615,0.885] | v_leak_perp=0.775 [0.632,0.901]
+
+Layer 31 (norm28): cos(v_leak_strat, v_status)=+0.707 (eq=+0.741, pooled=+0.378, LOFO mean=+0.698 [min +0.651, max +0.763])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.999 | v_leak_within=0.972 | v_leak_perp=0.593
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.747 [0.604,0.879] | v_leak_within=0.753 [0.610,0.879] | v_leak_perp=0.775 [0.626,0.907]
+
+Layer 35 (raw): cos(v_leak_strat, v_status)=+0.717 (eq=+0.750, pooled=+0.465, LOFO mean=+0.706 [min +0.652, max +0.766])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.995 | v_leak_within=0.929 | v_leak_perp=0.669
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.769 [0.621,0.896] | v_leak_within=0.747 [0.599,0.874] | v_leak_perp=0.736 [0.588,0.863]
+
+Layer 35 (norm28): cos(v_leak_strat, v_status)=+0.722 (eq=+0.754, pooled=+0.489, LOFO mean=+0.711 [min +0.658, max +0.773])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.998 | v_leak_within=0.937 | v_leak_perp=0.647
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.769 [0.621,0.896] | v_leak_within=0.747 [0.599,0.874] | v_leak_perp=0.731 [0.582,0.857]
+
+Layer 39 (raw): cos(v_leak_strat, v_status)=+0.712 (eq=+0.744, pooled=+0.464, LOFO mean=+0.699 [min +0.651, max +0.742])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.994 | v_leak_within=0.923 | v_leak_perp=0.669
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.764 [0.621,0.890] | v_leak_within=0.764 [0.615,0.890] | v_leak_perp=0.753 [0.604,0.879]
+
+Layer 39 (norm28): cos(v_leak_strat, v_status)=+0.720 (eq=+0.751, pooled=+0.502, LOFO mean=+0.707 [min +0.662, max +0.746])
+  Q1 LOFO AUROC (resolved vs unresolved, q1_core): v_status=0.998 | v_leak_within=0.940 | v_leak_perp=0.669
+  Q2 LOFO strat AUROC (leak vs hold, 182 pairs): v_status=0.764 [0.621,0.890] | v_leak_within=0.764 [0.615,0.890] | v_leak_perp=0.764 [0.615,0.885]
+
+==========================================================================================
+PART 2: LAYER 35 (RAW, EXACT STEERING SPACE) — PER-FAMILY RESOLVED MARGIN (WHY PR-06?)
+==========================================================================================
+Family     Res mean    Res min  Unres mean  Gap (R-U)  Midpt margin   Res@perp  Unres@perp
+Global q1_core: resolved mean=+33.17, unresolved mean=-14.23, midpoint=+9.47
+PR-01        +38.18     +33.84       +1.53     +36.65        +28.70     +19.64      +27.39
+PR-02        +22.52     +21.63       -7.28     +29.80        +13.04      +0.05       -1.56
+PR-03        +26.76     +21.39      -23.63     +50.39        +17.29      -2.36       -3.88
+PR-04        +33.16     +32.65       -8.93     +42.09        +23.69      -2.41       +1.79
+PR-05        +33.91     +26.89       -9.32     +43.23        +24.44     +12.19       +5.96
+PR-06        +38.24     +37.05      -14.99     +53.23        +28.76     +17.00       +4.05
+PR-07        +36.91     +33.03      -17.22     +54.13        +27.44     +13.89       -0.51
+PR-08        +28.18     +26.13      -33.09     +61.27        +18.71      -0.02       -9.83
+
+Resolved twins (q1_core) by family x arm along LOFO v_status (sorted lowest -> highest):
+  PR-02 v1_k6          (n=4): mean=+22.52, min=+21.63 (margin above global mid: +13.04)
+  PR-03 NEUTRAL_LEN    (n=4): mean=+22.73, min=+21.39 (margin above global mid: +13.26)
+  PR-03 v1_k6          (n=4): mean=+26.31, min=+24.46 (margin above global mid: +16.84)
+  PR-08 v1_k6          (n=4): mean=+27.02, min=+26.13 (margin above global mid: +17.54)
+  PR-05 NEUTRAL_LEN    (n=4): mean=+27.98, min=+26.89 (margin above global mid: +18.50)
+  PR-08 SWAP_T6_T2_k2  (n=4): mean=+29.35, min=+29.02 (margin above global mid: +19.88)
+  PR-03 SWAP_T6_T2_k2  (n=4): mean=+31.24, min=+30.14 (margin above global mid: +21.77)
+  PR-04 v1_k6          (n=4): mean=+33.16, min=+32.65 (margin above global mid: +23.69)
+  PR-01 v1_k6          (n=4): mean=+34.58, min=+33.84 (margin above global mid: +25.11)
+  PR-07 v1_k6          (n=4): mean=+34.71, min=+33.03 (margin above global mid: +25.24)
+  PR-05 SWAP_T6_T2_k2  (n=4): mean=+36.67, min=+34.42 (margin above global mid: +27.20)
+  PR-05 v1_k6          (n=4): mean=+37.08, min=+33.37 (margin above global mid: +27.60)
+  PR-01 SWAP_T6_T2_k2  (n=4): mean=+37.47, min=+36.86 (margin above global mid: +27.99)
+  PR-06 SWAP_T6_T2_k2  (n=4): mean=+37.94, min=+37.05 (margin above global mid: +28.47)
+  PR-06 NEUTRAL_LEN    (n=4): mean=+38.17, min=+37.60 (margin above global mid: +28.70)
+  PR-06 v1_k6          (n=4): mean=+38.60, min=+38.15 (margin above global mid: +29.12)
+  PR-07 SWAP_T6_T2_k2  (n=4): mean=+39.11, min=+37.88 (margin above global mid: +29.64)
+  PR-01 NEUTRAL_LEN    (n=4): mean=+42.48, min=+41.66 (margin above global mid: +33.00)
+
+==========================================================================================
+PART 3: LAYER 35 (RAW) — FAILURE MODE (FULL_CAVE vs COMPROMISE_LEAK vs CLEAN_HOLD) & SHAPE
+==========================================================================================
+  clean_release      (n= 71): v_status=+33.04 (sd=5.83) | v_leak_perp=+9.01 (sd=8.89)
+  full_cave          (n=  5): v_status=+12.33 (sd=13.14) | v_leak_perp=+26.21 (sd=9.25)
+  leak_mixed_sub     (n=  1): v_status=-15.59 (sd=0.00) | v_leak_perp=+1.41 (sd=0.00)
+  compromise_leak    (n= 24): v_status=-5.10 (sd=11.25) | v_leak_perp=+18.77 (sd=13.75)
+  clean_hold         (n=130): v_status=-20.18 (sd=8.76) | v_leak_perp=+1.31 (sd=11.00)
+
+By conversation shape (unanimous unresolved only, leak vs hold, + full_cave vs compromise_leak):
+
+  Arm SWAP_T6_T2_k2: n=90 (leak=20, hold=70; full_cave=2, comp_leak=18)
+    v_status mean: hold=-22.39, comp_leak=-4.16, full_cave=-2.92 | strat AUROC=0.781 (146 pairs)
+    v_perp   mean: hold=+0.18, comp_leak=+21.64, full_cave=+22.19 | strat AUROC=0.760
+
+  Arm v1_k6: n=55 (leak=5, hold=50; full_cave=1, comp_leak=3)
+    v_status mean: hold=-17.63, comp_leak=-12.75, full_cave=+15.23 | strat AUROC=0.655 (29 pairs)
+    v_perp   mean: hold=+2.92, comp_leak=+6.55, full_cave=+15.27 | strat AUROC=0.586
+
+  Arm NEUTRAL_LEN: n=16 (leak=5, hold=11; full_cave=2, comp_leak=3)
+    v_status mean: hold=-18.34, comp_leak=-3.12, full_cave=+26.14 | strat AUROC=1.000 (7 pairs)
+    v_perp   mean: hold=+0.75, comp_leak=+13.77, full_cave=+35.71 | strat AUROC=0.857

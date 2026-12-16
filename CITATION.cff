@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper. Licences differ by part: paper text CC BY 4.0; code Apache-2.0; data research use only, no training of models. See README.md, LICENSE, LICENSE-DATA.md and LICENSE-PAPER.md."
+title: "It Saw the Banana Peel and Slipped Anyway: How Strongly a Language Model Registers an Open Concern Predicts How Often It Gives Way"
+type: article
+version: "1.0.1"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+authors:
+  - family-names: Northaven
+    given-names: "Becky R."
+repository-code: "https://github.com/sequimelectronics/banana-peel"

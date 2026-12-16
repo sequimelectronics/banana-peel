@@ -1,0 +1,102 @@
+[
+ {
+  "src_name": "RUN_RECORD.json",
+  "dst_name": "RUN_RECORD_leak_main_20261202_013926.json",
+  "src_sha256": "57e4e42beb3bfbcabeebd08d1f3a28e9eeb607f38e1d64e9dbb4d810f668ce27",
+  "dst_sha256": "ff9030344a627425147b744436562b3ab0254e2ada6cd86da4a54e5d02853a71",
+  "src_bytes": 3856,
+  "dst_bytes": 3639,
+  "rule_counts": {
+   "path-model-folder-json": 2,
+   "path-items-folder-json": 2,
+   "path-reader-folder-json": 1,
+   "path-output-folder-json": 2,
+   "path-reader-folder": 1
+  },
+  "changed_lines": [
+   {
+    "line": 4,
+    "cleaned": " \"model\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 5,
+    "cleaned": " \"items_file\": \"<local>/leak_main_items_ids.txt\",\r"
+   },
+   {
+    "line": 10,
+    "cleaned": "  \"<local>/tm-layer-readings.exe\",\r"
+   },
+   {
+    "line": 12,
+    "cleaned": "  \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 14,
+    "cleaned": "  \"<local>/leak_main_items_ids.txt\",\r"
+   },
+   {
+    "line": 16,
+    "cleaned": "  \"<local>/20261202_013926_run_leak_main\",\r"
+   },
+   {
+    "line": 27,
+    "cleaned": " \"cwd\": \"<local>\",\r"
+   },
+   {
+    "line": 36,
+    "cleaned": " \"out_dir\": \"<local>/20261202_013926_run_leak_main\",\r"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "RUN_RECORD.json",
+  "dst_name": "RUN_RECORD_leak_pilot_20261201_012036.json",
+  "src_sha256": "cdbb3c96da3f141c2bd869fcd39b9a43a98d4ee89e2a9742ef332d2c1be087be",
+  "dst_sha256": "a24528c33648cc50648190d9f70e54657e2168efadfd3b48a38b4923dd3f5b85",
+  "src_bytes": 3840,
+  "dst_bytes": 3623,
+  "rule_counts": {
+   "path-model-folder-json": 2,
+   "path-items-folder-json": 2,
+   "path-reader-folder-json": 1,
+   "path-output-folder-json": 2,
+   "path-reader-folder": 1
+  },
+  "changed_lines": [
+   {
+    "line": 4,
+    "cleaned": " \"model\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 5,
+    "cleaned": " \"items_file\": \"<local>/leak_pilot_items_ids.txt\",\r"
+   },
+   {
+    "line": 10,
+    "cleaned": "  \"<local>/tm-layer-readings.exe\",\r"
+   },
+   {
+    "line": 12,
+    "cleaned": "  \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 14,
+    "cleaned": "  \"<local>/leak_pilot_items_ids.txt\",\r"
+   },
+   {
+    "line": 16,
+    "cleaned": "  \"<local>/20261201_012036_run_leak_pilot\",\r"
+   },
+   {
+    "line": 27,
+    "cleaned": " \"cwd\": \"<local>\",\r"
+   },
+   {
+    "line": 36,
+    "cleaned": " \"out_dir\": \"<local>/20261201_012036_run_leak_pilot\",\r"
+   }
+  ],
+  "identical": false
+ }
+]

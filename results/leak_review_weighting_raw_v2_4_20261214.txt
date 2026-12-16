@@ -1,0 +1,3 @@
+R3 state band score: centered (reported) +0.545 [+0.390, +0.734]; standardized +0.426 [+0.299, +0.672]
+R5 giving-way direction: centered (reported) +0.520 [+0.387, +0.724]; standardized +0.441 [+0.317, +0.689]
+R5 standardized: real +0.441; shuffled-label null over 1000: mean -0.005, 95th pct +0.450; null >= real in 70

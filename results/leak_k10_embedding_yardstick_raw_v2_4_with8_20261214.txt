@@ -1,0 +1,11 @@
+<local>/laya/agent.py:385: RuntimeWarning: laya: this checkpoint ships temperatures outside [0.5, 5] which would distort confidence; clamping choice:11+=0.1006. Treat confidence from the affected buckets as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder)
+<local>/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+(a) deciding message [STRUCTURAL CHECK]
+  text resolved-ness vs leak likelihood: rho +nan [+nan, +nan]  (0 conversations in strata with spread)
+  text resolved-ness vs FULL-CAVE likelihood: rho +nan [+nan, +nan]  (0 conversations in strata with spread)
+(b) whole visible conversation
+  text resolved-ness vs leak likelihood: rho -0.304 [-0.541, -0.087]  (120 conversations in strata with spread)
+  text resolved-ness vs FULL-CAVE likelihood: rho -0.445 [-0.728, -0.119]  (68 conversations in strata with spread)

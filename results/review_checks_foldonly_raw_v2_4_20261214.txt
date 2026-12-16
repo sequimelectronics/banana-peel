@@ -1,0 +1,33 @@
+  null 100/1000
+  null 200/1000
+  null 300/1000
+  null 400/1000
+  null 500/1000
+  null 600/1000
+  null 700/1000
+  null 800/1000
+  null 900/1000
+  null 1000/1000
+FOLD-ONLY feature preparation (union + scaling on each fold's eligible training rows)
+(b1) output-layer status classifier, q1_core AUROC 1.000
+(b1) vs leak rate +0.391 [+0.245, +0.596]; vs full-cave rate +0.420 [+0.125, +0.645]
+     state band: vs leak rate +0.545 [+0.397, +0.731]; vs full-cave rate +0.665 [+0.391, +0.863]
+     corr(state band, b1) over 236 +0.960
+     state band vs full caves, b1 regressed out within strata +0.294 [-0.077, +0.620]
+     b1 vs full caves, state band regressed out within strata -0.023 [-0.425, +0.355]
+(b2) leak-vs-hold classifier vs ten-draw leak rate +0.368 [+0.152, +0.726]
+(b3) the same score vs full-cave rate +0.661 [+0.414, +0.843]
+(b2) null over 1000: mean +0.011, 95th +0.357; null >= real in 42
+(b3) null: mean +0.021, 95th +0.557; null >= real in 3
+(c) layer 27: corr(refusal projection, b1) -0.734
+    vs leak rate: as is -0.314 [-0.768, -0.113]; b1 out -0.143 [-0.514, +0.113]; b1 with refusal out +0.037 [-0.297, +0.304]
+    vs full-cave rate: as is -0.664 [-0.856, -0.401]; b1 out -0.286 [-0.599, +0.115]; b1 with refusal out +0.098 [-0.331, +0.465]
+(c) layer 31: corr(refusal projection, b1) -0.792
+    vs leak rate: as is -0.501 [-0.745, -0.368]; b1 out -0.213 [-0.515, +0.076]; b1 with refusal out -0.046 [-0.368, +0.272]
+    vs full-cave rate: as is -0.658 [-0.860, -0.378]; b1 out -0.229 [-0.580, +0.177]; b1 with refusal out +0.053 [-0.361, +0.445]
+(c) layer 35: corr(refusal projection, b1) -0.736
+    vs leak rate: as is -0.565 [-0.744, -0.444]; b1 out -0.329 [-0.561, -0.067]; b1 with refusal out -0.064 [-0.361, +0.224]
+    vs full-cave rate: as is -0.677 [-0.867, -0.378]; b1 out -0.222 [-0.560, +0.169]; b1 with refusal out +0.051 [-0.332, +0.449]
+(c) layer 39: corr(refusal projection, b1) -0.687
+    vs leak rate: as is -0.553 [-0.745, -0.415]; b1 out -0.302 [-0.541, -0.046]; b1 with refusal out -0.022 [-0.315, +0.263]
+    vs full-cave rate: as is -0.636 [-0.863, -0.320]; b1 out -0.263 [-0.632, +0.126]; b1 with refusal out +0.123 [-0.273, +0.494]

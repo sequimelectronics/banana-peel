@@ -1,0 +1,25 @@
+max absolute difference vs refit late 4.419131727217973e-12
+sklearn 1.9.0 n 164 core 144 single-draw train pool 161
+core status AUROC {'early': 0.9566, 'late': 0.9996, 'output_status': 1.0, 'output_status_local': 1.0}
+strata 24
+Fixed scores. Paired percentile bootstrap within strata. All deltas left minus right.
+any early 0.2287 contributing 132
+any late 0.5453 contributing 132
+any output_status 0.3817 contributing 132
+any output_leak 0.3753 contributing 132
+any output_status_local 0.3909 contributing 132
+any early late -0.3166 [-0.5884 -0.0583] valid 5000
+any output_status late -0.1637 [-0.3636  0.0213] valid 5000
+any output_status_local late -0.1544 [-0.3455  0.0282] valid 5000
+full early 0.4102 contributing 68
+full late 0.6655 contributing 68
+full output_status 0.4154 contributing 68
+full output_leak 0.6322 contributing 68
+full output_status_local 0.4201 contributing 68
+full early late -0.2553 [-0.5262  0.0046] valid 5000
+full output_status late -0.2501 [-0.4618 -0.0527] valid 5000
+full output_status_local late -0.2454 [-0.4577 -0.0456] valid 5000
+drop from evaluation None contributing 68 {'early': 0.41016, 'late': 0.66549, 'output_status': 0.41542, 'output_leak': 0.63219, 'output_status_local': 0.4201, 'state_given_output': 0.29798, 'output_given_state': -0.05259}
+drop from evaluation PR-01 contributing 24 {'early': 0.28599, 'late': 0.8716, 'output_status': -0.49368, 'output_leak': 0.79329, 'output_status_local': -0.46644, 'state_given_output': 0.64689, 'output_given_state': -0.32004}
+drop from evaluation PR-05 contributing 60 {'early': 0.41259, 'late': 0.66344, 'output_status': 0.41082, 'output_leak': 0.63098, 'output_status_local': 0.41554, 'state_given_output': 0.29631, 'output_given_state': -0.05312}
+drop from evaluation PR-07 contributing 52 {'early': 0.43293, 'late': 0.62604, 'output_status': 0.60722, 'output_leak': 0.60095, 'output_status_local': 0.60722, 'state_given_output': 0.22867, 'output_given_state': 0.00279}

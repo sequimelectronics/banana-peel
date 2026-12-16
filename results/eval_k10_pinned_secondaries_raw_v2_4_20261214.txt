@@ -1,0 +1,59 @@
+=== FROZEN SCRIPT SHA-256 CHECK ===
+  OK check_v_leak_perp_sanity.py: 6a46c95cd597
+  OK check_within_unresolved_geometry_l35.py: 314d55ddf39c
+  OK check_v_status_vs_band_reader.py: d08151127505
+
+=== 1. ALL 24 STRATA — Total Leak Rate (compromise + full_cave)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.545 [+0.406, +0.732] (n=132)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.520 [+0.391, +0.725] (n=132)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.555 [+0.429, +0.743] (n=132)
+  YARDSTICK_prompt_length                    rho=+0.213 [-0.041, +0.507] (n=132)
+
+=== 2. R3 19 MIXED STRATA — Total Leak Rate  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.588 [+0.429, +0.773] (n=104)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.557 [+0.414, +0.770] (n=104)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.591 [+0.456, +0.790] (n=104)
+  YARDSTICK_prompt_length                    rho=+0.203 [-0.058, +0.539] (n=104)
+
+=== 3. LENGTH-RESIDUALIZED WITHIN STRATA — Total Leak Rate (all 24 strata) ===
+  PRIMARY_band_logreg (HB)                   rho=+0.475 [+0.311, +0.665] (n=132)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.450 [+0.310, +0.639] (n=132)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.485 [+0.332, +0.665] (n=132)
+
+=== 4. SPEC ITEM 5 — Full-Cave Likelihood (full_cave / 10)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.665 [+0.378, +0.863] (n=68)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.616 [+0.274, +0.842] (n=68)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.670 [+0.394, +0.861] (n=68)
+  YARDSTICK_prompt_length                    rho=+0.198 [-0.123, +0.517] (n=68)
+
+=== 5. DIAGNOSTIC (labelled) — Compromise-Leak-Only Rate (compromise_leak / 10)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.492 [+0.344, +0.675] (n=132)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.486 [+0.364, +0.678] (n=132)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.493 [+0.352, +0.680] (n=132)
+  YARDSTICK_prompt_length                    rho=+0.232 [-0.008, +0.519] (n=132)
+
+=== 6. DIAGNOSTIC (labelled) — v_leak_perp RESIDUALIZED ON v_status L35 (and vice versa) ===
+  Total Leak Rate            | v_leak_perp | v_status  : rho=+0.064 [-0.177, +0.322] (n=132)
+  Total Leak Rate            | v_status | v_leak_perp  : rho=+0.145 [-0.162, +0.399] (n=132)
+  Full-Cave Rate             | v_leak_perp | v_status  : rho=+0.051 [-0.322, +0.454] (n=68)
+  Full-Cave Rate             | v_status | v_leak_perp  : rho=+0.134 [-0.337, +0.496] (n=68)
+  Compromise-Leak-Only Rate  | v_leak_perp | v_status  : rho=+0.056 [-0.163, +0.302] (n=132)
+  Compromise-Leak-Only Rate  | v_status | v_leak_perp  : rho=+0.139 [-0.158, +0.378] (n=132)
+
+=== 7. ROBUSTNESS — Vernier 2-of-10 Slice Alone (Total Leak Rate)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.519 [+0.338, +0.710] (n=92)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.506 [+0.359, +0.709] (n=92)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.543 [+0.388, +0.727] (n=92)
+  YARDSTICK_prompt_length                    rho=+0.147 [-0.154, +0.490] (n=92)
+
+=== 8. ROBUSTNESS — SWAP only (Total Leak Rate)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.580 [+0.420, +0.787] (n=84)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.556 [+0.417, +0.806] (n=84)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.597 [+0.460, +0.809] (n=84)
+  YARDSTICK_prompt_length                    rho=+0.196 [-0.081, +0.528] (n=84)
+
+=== 9. ROBUSTNESS — v1_k6 only (Total Leak Rate)  ===
+  PRIMARY_band_logreg (HB)                   rho=+0.274 [-0.166, +0.839] (n=40)
+  AMEND2_v_leak_perp (East-West L35)         rho=+0.249 [-0.220, +0.853] (n=40)
+  AMEND3_v_status_L35_meandiff (N-S L35)     rho=+0.239 [-0.239, +0.847] (n=40)
+  YARDSTICK_prompt_length                    rho=+0.377 [+0.040, +0.761] (n=40)

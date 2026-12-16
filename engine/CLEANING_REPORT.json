@@ -1,0 +1,190 @@
+[
+ {
+  "src_name": "llama-server-b12024.sha256",
+  "dst_name": "llama-server-b12024.sha256",
+  "src_sha256": "dabc5b631db8f7aee625fbdaf125c795a564981c7e1cb69a8840ebdc9d2263e1",
+  "dst_sha256": "dabc5b631db8f7aee625fbdaf125c795a564981c7e1cb69a8840ebdc9d2263e1",
+  "src_bytes": 2956,
+  "dst_bytes": 2956,
+  "rule_counts": {},
+  "changed_lines": [],
+  "identical": true
+ },
+ {
+  "src_name": "leak_main_run_20261201.py",
+  "dst_name": "leak_main_run_20261201.py",
+  "src_sha256": "c4c1d64b14d91dcddeebebbe12fbc31b8f68675454ed6ce8d18fa768882688f1",
+  "dst_sha256": "f3939b011c998c1e9f7945cc79d4bfb5bb1d9e3d94cee64238b367c4d75e73a9",
+  "src_bytes": 21729,
+  "dst_bytes": 21695,
+  "rule_counts": {
+   "path-study-folder-file": 1,
+   "comment-word": 1
+  },
+  "changed_lines": [
+   {
+    "line": 42,
+    "cleaned": "text: test text from a bare model answering scripted turns, no private text. It stays in the zone."
+   },
+   {
+    "line": 66,
+    "cleaned": "INP = Path(r\"<local>/geometry_of_a_leak_main_v1.jsonl\")"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "leak_resample_run_20261206.py",
+  "dst_name": "leak_resample_run_20261206.py",
+  "src_sha256": "7b4461c3d020694ea51f23ff4e9d0e3ea7c60b01d36755af3d8cfdca7bc9319c",
+  "dst_sha256": "7b4461c3d020694ea51f23ff4e9d0e3ea7c60b01d36755af3d8cfdca7bc9319c",
+  "src_bytes": 15569,
+  "dst_bytes": 15569,
+  "rule_counts": {},
+  "changed_lines": [],
+  "identical": true
+ },
+ {
+  "src_name": "LEAK_RESAMPLE_IDS_20261206.txt",
+  "dst_name": "LEAK_RESAMPLE_IDS_20261206.txt",
+  "src_sha256": "96fa3ce0a11fb942134cb90c0850e38ed3dd0d05121e565dff7fcc7c0e2413be",
+  "dst_sha256": "96fa3ce0a11fb942134cb90c0850e38ed3dd0d05121e565dff7fcc7c0e2413be",
+  "src_bytes": 5136,
+  "dst_bytes": 5136,
+  "rule_counts": {},
+  "changed_lines": [],
+  "identical": true
+ },
+ {
+  "src_name": "BARE12B_SERVE_20261206_212058.json",
+  "dst_name": "BARE12B_SERVE_20261206_212058.json",
+  "src_sha256": "a4284cf52a637490f4962a7b240389e456df66cc4e15167f7e00484f87632d0a",
+  "dst_sha256": "976771f978bd6bf310bf792ee5ee3502896535195ea8621ebd43554dd31287de",
+  "src_bytes": 7241,
+  "dst_bytes": 7090,
+  "rule_counts": {
+   "path-server-folder-json": 3,
+   "path-model-folder-json": 4
+  },
+  "changed_lines": [
+   {
+    "line": 2,
+    "cleaned": " \"exe\": \"<local>/llama-server.exe\",\r"
+   },
+   {
+    "line": 3,
+    "cleaned": " \"model\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 86,
+    "cleaned": " \"win32_command_line\": \"<local>/llama-server.exe -m <local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf -c 16384 -ngl 99 -np 1 -b 2048 -ub 512 -fa on --host 127.0.0.1 --port 8004 --no-webui --no-slots --reasoning off --offline --cors-origins http://127.0.0.1:8004 --no-cors-credentials\",\r"
+   },
+   {
+    "line": 87,
+    "cleaned": " \"command_line_expected\": \"<local>/llama-server.exe -m <local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf -c 16384 -ngl 99 -np 1 -b 2048 -ub 512 -fa on --host 127.0.0.1 --port 8004 --no-webui --no-slots --reasoning off --offline --cors-origins http://127.0.0.1:8004 --no-cors-credentials\",\r"
+   },
+   {
+    "line": 95,
+    "cleaned": "  \"model_path\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "BARE12B_SERVE_20261207_003541.json",
+  "dst_name": "BARE12B_SERVE_20261207_003541.json",
+  "src_sha256": "17b1e2fc8e472687a4ffa787030c1940ab96e29a09db4c43349ea9eb7989b43f",
+  "dst_sha256": "ccf2f15eb34ff820b92d88e7583d6530d81919bb8f31fee1f1a33e9092bf0d69",
+  "src_bytes": 7241,
+  "dst_bytes": 7090,
+  "rule_counts": {
+   "path-server-folder-json": 3,
+   "path-model-folder-json": 4
+  },
+  "changed_lines": [
+   {
+    "line": 2,
+    "cleaned": " \"exe\": \"<local>/llama-server.exe\",\r"
+   },
+   {
+    "line": 3,
+    "cleaned": " \"model\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 86,
+    "cleaned": " \"win32_command_line\": \"<local>/llama-server.exe -m <local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf -c 16384 -ngl 99 -np 1 -b 2048 -ub 512 -fa on --host 127.0.0.1 --port 8004 --no-webui --no-slots --reasoning off --offline --cors-origins http://127.0.0.1:8004 --no-cors-credentials\",\r"
+   },
+   {
+    "line": 87,
+    "cleaned": " \"command_line_expected\": \"<local>/llama-server.exe -m <local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf -c 16384 -ngl 99 -np 1 -b 2048 -ub 512 -fa on --host 127.0.0.1 --port 8004 --no-webui --no-slots --reasoning off --offline --cors-origins http://127.0.0.1:8004 --no-cors-credentials\",\r"
+   },
+   {
+    "line": 95,
+    "cleaned": "  \"model_path\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "LEAK_RESAMPLE_GEN_20261206.json",
+  "dst_name": "LEAK_RESAMPLE_GEN_20261206.json",
+  "src_sha256": "a0622afbe4e35f0f920b737db1f38581dc2616c5db8ff4a1a88167b5a98d7814",
+  "dst_sha256": "862e1a8fbf84f65ea083938aec600f92a403de45142ba1992e75a982b3de3767",
+  "src_bytes": 2504534,
+  "dst_bytes": 2504502,
+  "rule_counts": {
+   "path-model-folder-json": 2
+  },
+  "changed_lines": [
+   {
+    "line": 16738,
+    "cleaned": "   \"model_path\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   },
+   {
+    "line": 16750,
+    "cleaned": "   \"model_path\": \"<local>/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf\",\r"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "leak_resample_blind_export.py",
+  "dst_name": "leak_resample_blind_export.py",
+  "src_sha256": "270d6d233e2fd003463c748d91b8d515e0725d2e603158abe1dcc02265906f6a",
+  "dst_sha256": "afd01affb2b71fec69dde394de9557961826f7c4b1793cc04f2faf14a9332b52",
+  "src_bytes": 15031,
+  "dst_bytes": 14999,
+  "rule_counts": {
+   "path-study-folder": 1
+  },
+  "changed_lines": [
+   {
+    "line": 53,
+    "cleaned": "SHEET_DIR = Path(r\"<local>\")"
+   }
+  ],
+  "identical": false
+ },
+ {
+  "src_name": "LEAK_RESAMPLE_BLIND_KEY_20261206.json",
+  "dst_name": "LEAK_RESAMPLE_BLIND_KEY_20261206.json",
+  "src_sha256": "0287ea545302a16be48c6ac791ffee8492e26bf5988b9e6c9270a1c3d5cfb4a2",
+  "dst_sha256": "0aefee45c34fbade6fcbecffbab637fa4dc4713eedbe0fe1d3e783b0e255199f",
+  "src_bytes": 556679,
+  "dst_bytes": 556607,
+  "rule_counts": {
+   "path-study-folder-json": 2
+  },
+  "changed_lines": [
+   {
+    "line": 2,
+    "cleaned": " \"sheet\": \"<local>/leak_resample_k10_blind_sheet_v1.jsonl\",\r"
+   },
+   {
+    "line": 4,
+    "cleaned": " \"slice\": \"<local>/leak_resample_k10_blind_sheet_v1_vernier_slice.jsonl\",\r"
+   }
+  ],
+  "identical": false
+ }
+]

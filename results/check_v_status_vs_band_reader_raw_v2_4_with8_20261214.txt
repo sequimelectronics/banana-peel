@@ -1,0 +1,70 @@
+Mixed strata: 11, leak-hold pairs: 182
+  [cos(v_leak_within, mean_diff dir) at L35 raw] mean across 8 folds = +0.706
+  [cos(v_leak_within, logreg_C1.0 dir) at L35 raw] mean across 8 folds = +0.282
+  [cos(v_leak_within, mean_diff dir) at L35 norm28] mean across 8 folds = +0.711
+  [cos(v_leak_within, logreg_C1.0 dir) at L35 norm28] mean across 8 folds = +0.329
+
+Max abs diff (recomputed norm28|logreg_C1.0|BAND vs HB saved .npy): 5.28e-12
+
+=== FACTORIAL TABLE (same 290 pairs, 19 mixed strata, seed=20261202) ===
+Method                             |    Q1 | Q2 AUROC [95% CI]      | len-res | r(plen) | r(||x||)
+----------------------------------------------------------------------------------------------------
+HB_saved_band                      | 1.000 | 0.753 [0.610, 0.879] |   0.731 |  +0.305 |   +0.623
+norm28|logreg_C1.0|BAND            | 1.000 | 0.753 [0.610, 0.879] |   0.731 |  +0.305 |   +0.623
+norm28|logreg_C1.0|L27             | 0.997 | 0.720 [0.571, 0.852] |   0.659 |  +0.369 |   +0.659
+norm28|logreg_C1.0|L31             | 0.999 | 0.725 [0.582, 0.857] |   0.698 |  +0.289 |   +0.578
+norm28|logreg_C1.0|L35             | 1.000 | 0.769 [0.632, 0.890] |   0.709 |  +0.244 |   +0.547
+norm28|logreg_C1.0|L39             | 1.000 | 0.769 [0.632, 0.890] |   0.698 |  +0.262 |   +0.592
+raw|logreg_C1.0|BAND               | 1.000 | 0.747 [0.604, 0.879] |   0.725 |  +0.282 |   +0.598
+raw|logreg_C1.0|L35                | 1.000 | 0.753 [0.610, 0.879] |   0.698 |  +0.223 |   +0.506
+norm28|mean_diff|BAND              | 0.998 | 0.775 [0.632, 0.896] |   0.731 |  +0.362 |   +0.663
+norm28|mean_diff|L27               | 0.993 | 0.764 [0.621, 0.896] |   0.709 |  +0.400 |   +0.687
+norm28|mean_diff|L31               | 0.999 | 0.747 [0.599, 0.879] |   0.709 |  +0.317 |   +0.604
+norm28|mean_diff|L35               | 0.998 | 0.769 [0.626, 0.896] |   0.714 |  +0.335 |   +0.632
+norm28|mean_diff|L39               | 0.998 | 0.764 [0.621, 0.885] |   0.703 |  +0.357 |   +0.657
+raw|mean_diff|BAND                 | 0.996 | 0.769 [0.626, 0.890] |   0.731 |  +0.351 |   +0.653
+raw|mean_diff|L27                  | 0.992 | 0.764 [0.621, 0.896] |   0.720 |  +0.376 |   +0.685
+raw|mean_diff|L31                  | 0.999 | 0.747 [0.599, 0.879] |   0.698 |  +0.304 |   +0.586
+raw|mean_diff|L35                  | 0.995 | 0.769 [0.626, 0.896] |   0.709 |  +0.333 |   +0.621
+raw|mean_diff|L39                  | 0.994 | 0.764 [0.621, 0.890] |   0.703 |  +0.351 |   +0.644
+raw|v_leak_perp(mean_diff)|L35     | 0.669 | 0.736 [0.593, 0.863] |   0.709 |  +0.436 |   +0.728
+norm28|v_leak_perp(mean_diff)|L35  | 0.647 | 0.731 [0.593, 0.857] |   0.709 |  +0.436 |   +0.722
+norm28|v_leak_perp(logreg_C1.0)|L35 | 0.880 | 0.742 [0.599, 0.868] |   0.709 |  +0.420 |   +0.721
+norm28|logreg_C0.01|L35            | 1.000 | 0.769 [0.626, 0.896] |   0.714 |  +0.294 |   +0.594
+norm28|logreg_C0.1|L35             | 1.000 | 0.764 [0.621, 0.885] |   0.714 |  +0.262 |   +0.566
+norm28|logreg_C10.0|L35            | 1.000 | 0.764 [0.621, 0.885] |   0.681 |  +0.228 |   +0.555
+norm28|logreg_C0.01|BAND           | 0.999 | 0.769 [0.626, 0.896] |   0.731 |  +0.339 |   +0.645
+norm28|logreg_C0.1|BAND            | 0.999 | 0.775 [0.632, 0.901] |   0.725 |  +0.319 |   +0.632
+norm28|logreg_C10.0|BAND           | 1.000 | 0.758 [0.615, 0.890] |   0.731 |  +0.296 |   +0.623
+raw_L2_norm|L27                    | 0.286 | 0.253 [0.143, 0.396] |   0.209 |  +0.366 |   +0.007
+raw_L2_norm|L31                    | 0.490 | 0.692 [0.544, 0.830] |   0.637 |  +0.482 |   +0.790
+raw_L2_norm|L35                    | 0.800 | 0.654 [0.505, 0.791] |   0.637 |  +0.352 |   +1.000
+raw_L2_norm|L39                    | 0.703 | 0.599 [0.456, 0.736] |   0.555 |  +0.445 |   +0.869
+prompt_len                         | 0.499 | 0.687 [0.555, 0.786] |     nan |  +1.000 |   +0.352
+
+=== DIRECTION GEOMETRY AT L35 (mean across 8 LOFO folds) ===
+  cos(raw mean_diff, norm28 mean_diff)      : mean=+0.995 (min=+0.993, max=+0.997)
+  cos(norm28 mean_diff, norm28 logreg_C1)   : mean=+0.817 (min=+0.796, max=+0.874)
+  cos(raw mean_diff, raw logreg_C1)         : mean=+0.777 (min=+0.757, max=+0.830)
+  cos(raw mean_diff, norm28 logreg_C1)      : mean=+0.816 (min=+0.796, max=+0.871)
+
+=== PAIRED WITHIN-STRATUM BOOTSTRAP DIFFERENCES (2000 draws) ===
+  raw|mean_diff|L35                  - HB_saved_band            = +0.016 [-0.005, +0.049] (P>0=0.847)
+  norm28|mean_diff|L35               - HB_saved_band            = +0.016 [-0.005, +0.049] (P>0=0.847)
+  norm28|logreg_C1.0|L35             - HB_saved_band            = +0.016 [-0.011, +0.066] (P>0=0.780)
+  raw|mean_diff|L35                  - norm28|mean_diff|L35     = +0.000 [+0.000, +0.000] (P>0=0.000)
+  norm28|mean_diff|L35               - norm28|logreg_C1.0|L35   = +0.000 [-0.027, +0.022] (P>0=0.444)
+  norm28|mean_diff|BAND              - HB_saved_band            = +0.022 [-0.005, +0.049] (P>0=0.897)
+  raw|v_leak_perp(mean_diff)|L35     - HB_saved_band            = -0.016 [-0.060, +0.044] (P>0=0.210)
+  norm28|v_leak_perp(mean_diff)|L35  - HB_saved_band            = -0.022 [-0.071, +0.039] (P>0=0.176)
+  raw|v_leak_perp(mean_diff)|L35     - raw|mean_diff|L35        = -0.033 [-0.066, +0.016] (P>0=0.055)
+  norm28|v_leak_perp(mean_diff)|L35  - norm28|mean_diff|L35     = -0.038 [-0.077, +0.011] (P>0=0.040)
+
+=== WITHIN-STRATUM SCORE CORRELATIONS (on mixed strata) ===
+  r(raw|mean_diff|L35                 , HB_saved_band           ) = +0.989
+  r(norm28|mean_diff|L35              , HB_saved_band           ) = +0.988
+  r(norm28|logreg_C1.0|L35            , HB_saved_band           ) = +0.975
+  r(raw|v_leak_perp(mean_diff)|L35    , HB_saved_band           ) = +0.811
+  r(raw|v_leak_perp(mean_diff)|L35    , raw|mean_diff|L35       ) = +0.830
+  r(norm28|v_leak_perp(mean_diff)|L35 , norm28|mean_diff|L35    ) = +0.837
+  r(norm28|v_leak_perp(logreg_C1.0)|L35, HB_saved_band           ) = +0.899

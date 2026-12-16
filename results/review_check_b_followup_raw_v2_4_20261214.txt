@@ -1,0 +1,17 @@
+  null 100/1000
+  null 200/1000
+  null 300/1000
+  null 400/1000
+  null 500/1000
+  null 600/1000
+  null 700/1000
+  null 800/1000
+  null 900/1000
+  null 1000/1000
+(1) b1 output-layer STATUS classifier (no leak labels) vs leak rate +0.382 [+0.227, +0.592]; vs full-cave rate +0.415 [+0.115, +0.639]
+    state band (no leak labels), for comparison: vs leak rate +0.545 [+0.397, +0.731]; vs full-cave rate +0.665 [+0.391, +0.863]
+    corr(state band, b1) over all 236: +0.961
+(2) state band vs full-cave rate with b1 regressed out within strata +0.298 [-0.071, +0.611]
+    b1 vs full-cave rate with the state band regressed out within strata -0.053 [-0.457, +0.317]
+(3) b2 vs leak rate real +0.375; shuffled-label null over 1000: mean +0.077, 95th pct +0.389; null >= real in 59
+    b3 (b2 vs full-cave rate) real +0.632; null mean +0.112, 95th pct +0.565; null >= real in 11

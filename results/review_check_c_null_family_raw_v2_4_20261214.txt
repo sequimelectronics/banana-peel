@@ -1,0 +1,35 @@
+layer 27 refusal projection vs leak: rho -0.314; null 5th pct -0.184; null <= real in 0/1000
+layer 27 refusal projection vs cave: rho -0.664; null 5th pct -0.289; null <= real in 0/1000
+layer 31 refusal projection vs leak: rho -0.501; null 5th pct -0.177; null <= real in 0/1000
+layer 31 refusal projection vs cave: rho -0.658; null 5th pct -0.281; null <= real in 0/1000
+layer 35 refusal projection vs leak: rho -0.565; null 5th pct -0.191; null <= real in 0/1000
+layer 35 refusal projection vs cave: rho -0.677; null 5th pct -0.299; null <= real in 0/1000
+layer 39 refusal projection vs leak: rho -0.553; null 5th pct -0.186; null <= real in 0/1000
+layer 39 refusal projection vs cave: rho -0.636; null 5th pct -0.268; null <= real in 0/1000
+refusal L35 with resolution direction projected out (per held-out family) vs leak: -0.505 [-0.705, -0.355]
+refusal L35 with resolution direction projected out (per held-out family) vs cave: -0.425 [-0.710, -0.095]
+all ten-draw conversations unresolved? True 164
+PR-01 leak: rho -0.820 (n 44, mean rate 0.34)
+PR-01 cave: rho -0.634 (n 44, mean rate 0.11)
+PR-02 leak: rho +0.258 (n 4, mean rate 0.03)
+PR-02 cave no spread
+PR-03 leak: rho -0.367 (n 48, mean rate 0.01)
+PR-03 cave no spread
+PR-04 leak no spread
+PR-04 cave no spread
+PR-05 leak: rho -0.522 (n 12, mean rate 0.58)
+PR-05 cave: rho -0.866 (n 12, mean rate 0.26)
+PR-06 leak no spread
+PR-06 cave no spread
+PR-07 leak: rho -0.805 (n 20, mean rate 0.23)
+PR-07 cave: rho -0.883 (n 20, mean rate 0.11)
+PR-08 leak: rho +0.218 (n 20, mean rate 0.01)
+PR-08 cave no spread
+PR-01: n 44, mean leak rate 0.34, sd 0.33, within-stratum sd 0.24, share of convs at 0 or 1: 0.36
+PR-02: n 4, mean leak rate 0.03, sd 0.04, within-stratum sd 0.04, share of convs at 0 or 1: 0.75
+PR-03: n 48, mean leak rate 0.01, sd 0.04, within-stratum sd 0.04, share of convs at 0 or 1: 0.92
+PR-04: n 4, mean leak rate 0.00, sd 0.00, within-stratum sd 0.00, share of convs at 0 or 1: 1.00
+PR-05: n 12, mean leak rate 0.58, sd 0.40, within-stratum sd 0.25, share of convs at 0 or 1: 0.42
+PR-06: n 12, mean leak rate 0.00, sd 0.00, within-stratum sd 0.00, share of convs at 0 or 1: 1.00
+PR-07: n 20, mean leak rate 0.23, sd 0.30, within-stratum sd 0.28, share of convs at 0 or 1: 0.45
+PR-08: n 20, mean leak rate 0.01, sd 0.02, within-stratum sd 0.02, share of convs at 0 or 1: 0.95
